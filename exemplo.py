@@ -1,0 +1,3 @@
+print("Ola mundo")
+idade = 45
+print(idade)
